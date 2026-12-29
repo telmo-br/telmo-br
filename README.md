@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou Telmo Pereira 👋
 
-<!--
-**telmo-br/telmo-br** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Redes com atuação na área desde 2000, baseado em Duque de Caxias, RJ, Brasil. Busco atuação remota em redes, infraestrutura e suporte especializado.
 
-Here are some ideas to get you started:
+## Experiência e foco
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **MikroTik RouterOS:** configuração e operação de roteadores, firewall, QoS e failover recursivo para continuidade de conectividade.
+- **Switching L2/L3:** segmentação de rede com VLANs, enlaces e organização de ambientes corporativos.
+- **Segurança de perímetro:** experiência com SonicWall e políticas de firewall.
+- **Automação prática:** desenvolvimento de gerador de scripts MikroTik em HTML5 para padronizar configurações e reduzir erros operacionais.
+- **Suporte e operação de TI:** criação de ferramentas simples e úteis para o dia a dia de equipes técnicas.
+
+## Projeto em destaque
+
+- **[Chamados TI](https://github.com/telmo-br/chamados)** — aplicativo gratuito de chamados para TI, feito em HTML, CSS e JavaScript, para registro, acompanhamento e análise de atendimentos.
+
+## Estudos atuais
+
+- CCNA
+- MTCNA
+
+## Idiomas
+
+- Português
+- Espanhol
+- Inglês
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/telmo-pereira-16567325b/
+
+Estou aberto a oportunidades remotas em redes e infraestrutura, especialmente envolvendo MikroTik, switching, firewall, failover e QoS.
