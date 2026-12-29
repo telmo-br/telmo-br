@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="Logo de Telmo Pereira — T formada por nós de rede com caminhos redundantes" width="220">
+</p>
+
 # Olá, eu sou Telmo Pereira 👋
 
 Analista de Redes com atuação na área desde 2000, baseado em Duque de Caxias, RJ, Brasil. Busco atuação remota em redes, infraestrutura e suporte especializado.
